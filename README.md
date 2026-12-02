@@ -2,7 +2,7 @@
 
 My final capstone project from the six-month Frontend Development Internship at Vyreo Innovations (May – November 2026).
 
-**Live site:** (link added after deployment)
+**Live site:** https://efe-bright-portfolio-kappa.vercel.app
 
 A one-page portfolio with a Hero, About (my learning journey), Skills, My Practice (four exercises from the programme, shown as screenshots) and a working Contact form.
 
